@@ -1520,5 +1520,12 @@
     "asOf": "2026-12-24T18:19:38.286651+00:00",
     "snapshotId": "652acac299e2aec1",
     "source": "navigator-cabinet"
+  },
+  {
+    "date": "2026-12-25",
+    "equityUsd": 13293.73,
+    "asOf": "2026-12-25T13:34:06.451751+00:00",
+    "snapshotId": "b2c9d35dfcdb116e",
+    "source": "navigator-cabinet"
   }
 ]

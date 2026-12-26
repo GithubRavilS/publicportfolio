@@ -1524,6 +1524,14 @@
   {
     "date": "2026-12-25",
     "equityUsd": 13293.73,
+    "walletIdleUsd": 21.8,
+    "collateralUsd": 11038.93,
+    "debtUsd": 5619.68,
+    "liquidityUsd": 7386.25,
+    "yieldPrincipalUsd": 466.43,
+    "rewardsAccruedUsd": 61.87,
+    "borrowAprPct": 5.67,
+    "healthFactor": 1.7451,
     "asOf": "2026-12-25T13:34:06.451751+00:00",
     "snapshotId": "b2c9d35dfcdb116e",
     "source": "navigator-cabinet"
